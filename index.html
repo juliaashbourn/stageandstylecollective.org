@@ -3,137 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stage and Style Collective LLC | Updating Soon</title>
+    <title>Stage and Style Collective LLC | Professional Fashion Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body, html {
-            height: 100%;
-            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-        }
-
-        .bg-image {
-            /* صورة احترافية من Unsplash مخصصة للأناقة والديكور */
-            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
-                              url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=1920');
-            height: 100%;
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Montserrat', sans-serif; }
+        h1, h2, .font-serif { font-family: 'Playfair Display', serif; }
+        .parallax {
+            background-attachment: fixed;
             background-position: center;
             background-repeat: no-repeat;
             background-size: cover;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .content {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            padding: 3rem;
-            border-radius: 2px;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            text-align: center;
-            color: white;
-            max-width: 700px;
-            width: 90%;
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            font-weight: 300;
-            margin-bottom: 1.5rem;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-        }
-
-        .divider {
-            width: 50px;
-            height: 2px;
-            background-color: #c5a059; /* لون ذهبي خافت للاستايل */
-            margin: 0 auto 1.5rem;
-        }
-
-        h2 {
-            font-size: 1.2rem;
-            font-weight: 400;
-            color: #c5a059;
-            margin-bottom: 2rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
-        p {
-            font-size: 1.1rem;
-            line-height: 1.8;
-            margin-bottom: 2.5rem;
-            opacity: 0.9;
-        }
-
-        .contact-info {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-            border-top: 1px solid rgba(255, 255, 255, 0.2);
-            padding-top: 2rem;
-        }
-
-        .contact-item {
-            text-align: center;
-        }
-
-        .contact-item small {
-            display: block;
-            text-transform: uppercase;
-            font-size: 0.7rem;
-            letter-spacing: 1px;
-            margin-bottom: 5px;
-            color: #c5a059;
-        }
-
-        .contact-item a {
-            color: white;
-            text-decoration: none;
-            font-size: 0.95rem;
-            transition: 0.3s;
-        }
-
-        .contact-item a:hover {
-            color: #c5a059;
-        }
-
-        @media (max-width: 600px) {
-            .contact-info {
-                grid-template-columns: 1fr;
-            }
-            h1 { font-size: 1.8rem; }
         }
     </style>
 </head>
-<body>
+<body class="bg-white text-gray-900">
 
-    <div class="bg-image">
-        <div class="content">
-            <h1>Stage and Style Collective LLC</h1>
-            <div class="divider"></div>
-            <h2>We Update Soon</h2>
-            <p>Our digital presence is undergoing a professional makeover to better serve your style needs. Stay tuned for our new collective experience.</p>
-            
-            <div class="contact-info">
-                <div class="contact-item">
-                    <small>Inquiries</small>
-                    <a href="mailto:admin@stageandstylecollective.org">admin@stageandstylecollective.org</a>
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-widest text-black">STAGE & STYLE</div>
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider font-semibold">
+                <a href="#home" class="hover:text-amber-600 transition">Home</a>
+                <a href="#about" class="hover:text-amber-600 transition">About</a>
+                <a href="#services" class="hover:text-amber-600 transition">Services</a>
+                <a href="#portfolio" class="hover:text-amber-600 transition">Showcase</a>
+                <a href="#privacy" class="hover:text-amber-600 transition">Privacy</a>
+                <a href="#contact" class="hover:text-amber-600 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="h-screen flex items-center justify-center parallax" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=1920');">
+        <div class="text-center text-white px-4">
+            <h1 class="text-5xl md:text-8xl mb-6">Elevating Collective Style</h1>
+            <p class="text-lg md:text-2xl font-light tracking-widest uppercase mb-8">Professional Clothing & Accessories Retailers</p>
+            <a href="#about" class="border border-white px-10 py-4 hover:bg-white hover:text-black transition duration-300">Discover More</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-amber-600 font-bold tracking-widest uppercase text-sm">Our Story</span>
+                <h2 class="text-4xl mt-4 mb-6">Redefining the standard of retail excellence.</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">Located in Redmond, OR, Stage and Style Collective LLC operates at the intersection of high-end fashion and accessible style. Our mission is to provide a curated collection of clothing and accessories that empower personal expression.</p>
+                <p class="text-gray-600 leading-relaxed">We don't just sell products; we manage a collective experience that prioritizes quality, sustainability, and trend-setting designs.</p>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=800" class="rounded shadow-2xl relative z-10" alt="Fashion">
+                <div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-amber-600 z-0"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl mb-4">Core Services</h2>
+                <div class="w-16 h-1 bg-amber-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="p-8 border border-gray-100 hover:shadow-xl transition">
+                    <h3 class="font-bold mb-4 uppercase text-sm tracking-widest">Retail Curation</h3>
+                    <p class="text-gray-500 text-sm">Expert selection of seasonal clothing and jewelry collections.</p>
                 </div>
-                <div class="contact-item">
-                    <small>Contact</small>
-                    <a href="tel:5677468804">567-746-8804</a>
+                <div class="p-8 border border-gray-100 hover:shadow-xl transition">
+                    <h3 class="font-bold mb-4 uppercase text-sm tracking-widest">Style Consulting</h3>
+                    <p class="text-gray-500 text-sm">Personalized styling sessions for individuals and professional groups.</p>
+                </div>
+                <div class="p-8 border border-gray-100 hover:shadow-xl transition">
+                    <h3 class="font-bold mb-4 uppercase text-sm tracking-widest">Global Sourcing</h3>
+                    <p class="text-gray-500 text-sm">Providing unique accessories sourced from top international designers.</p>
+                </div>
+                <div class="p-8 border border-gray-100 hover:shadow-xl transition">
+                    <h3 class="font-bold mb-4 uppercase text-sm tracking-widest">Digital Catalog</h3>
+                    <p class="text-gray-500 text-sm">Comprehensive mobile app access to our entire retail inventory.</p>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
+
+    <section id="portfolio" class="grid md:grid-cols-3">
+        <div class="h-80 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&q=80&w=800');"></div>
+        <div class="h-80 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1445205170230-053b830c6050?auto=format&fit=crop&q=80&w=800');"></div>
+        <div class="h-80 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=800');"></div>
+    </section>
+
+    <section id="privacy" class="py-24 bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl mb-10 text-center font-serif">Privacy Compliance</h2>
+            <div class="bg-white/5 p-8 rounded border border-white/10 text-gray-400 text-sm leading-relaxed max-h-80 overflow-y-auto">
+                <p class="mb-4"><strong>Last Updated: May 2026</strong></p>
+                <p class="mb-4">At Stage and Style Collective LLC, your privacy is paramount. We collect only necessary information required to fulfill retail orders and improve app functionality. This includes your name, shipping address, and payment preferences.</p>
+                <p class="mb-4">We do not share your personal data with third-party marketers. All transactions are encrypted to ensure the highest level of security. By using our app and website, you agree to the collection of data as described in this policy.</p>
+                <p>For data removal requests, please contact us at admin@stageandstylecollective.org.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl mb-12">Connect With The Collective</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-4">
+                    <p class="font-bold uppercase tracking-widest text-xs text-amber-600">Email Address</p>
+                    <a href="mailto:admin@stageandstylecollective.org" class="text-2xl hover:text-amber-600 transition">admin@stageandstylecollective.org</a>
+                </div>
+                <div class="space-y-4">
+                    <p class="font-bold uppercase tracking-widest text-xs text-amber-600">Direct Line</p>
+                    <a href="tel:5677468804" class="text-2xl hover:text-amber-600 transition">567-746-8804</a>
+                </div>
+            </div>
+            <div class="mt-20 pt-10 border-t border-gray-100 text-gray-400 text-xs">
+                2103 Condor Ct, Redmond, OR 97756-8281, United States
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-50 py-10 text-center text-xs tracking-widest text-gray-400 uppercase">
+        &copy; 2026 Stage and Style Collective LLC. All Rights Reserved.
+    </footer>
 
 </body>
 </html>
